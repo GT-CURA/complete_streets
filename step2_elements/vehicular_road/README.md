@@ -30,9 +30,9 @@ A CSV file showing the number of vehicular lanes for each road segment (`lanes_c
 
 ### 4. Determine Road Type 
    - If such pairs are found, classify the segment as a **dual carriageway**
-      - a road that has a single continuous surface or strip for traffic travelling in both directions, with no central reservation or physical barrier to separate opposing flows
-   - Otherwise, label the segement as a **single carriageway**
       - a road where the traffic flowing in opposite directions is separated by a physical barrier or strip of land
+   - Otherwise, label the segement as a **single carriageway**
+      - a road that has a single continuous surface or strip for traffic travelling in both directions, with no central reservation or physical barrier to separate opposing flows
 <p align="center"> <img src="fig/fig1.png" width="500
 " alt="Road Segment Point Sampling Workflow"> </p>
 

@@ -35,9 +35,9 @@ A CSV file showing the presence of median on road through a binary indicator:
    - Calculate the **bearing** (direction) of each segment to identify its travel orientation.  
    - Search for **parallel & opposite-direction** segments located within a specified distance threshold (e.g., 15 meters). This essentially checks if both nearest edges are one-way and have opposite bearings.
    - If such pairs are found, classify the segment as a **dual carriageway**
-      - A road that has a single continuous surface or strip for traffic travelling in both directions, with no central reservation or physical barrier to separate opposing flows
-   - Otherwise, label the segement as a **single carriageway**
       - A road where the traffic flowing in opposite directions is separated by a physical barrier or strip of land
+   - Otherwise, label the segement as a **single carriageway**
+      - A road that has a single continuous surface or strip for traffic travelling in both directions, with no central reservation or physical barrier to separate opposing flows
 <p align="left"> <img src="fig/fig1.png" width="640" alt="Road Segment Point Sampling Workflow"> </p>
 
 ### 5. Determine the Presence of Median

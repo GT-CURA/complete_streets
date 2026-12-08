@@ -115,12 +115,4 @@ For each road segment i:
 This formulation balances amenity density with segment length.
 
 ### References
-If you use this methodology or code, please cite:
-
-```bibtex
-@article{,
-  title   = {},
-  author  = {Lieu, S. J., Lee, J., Jones, B., Synn, S., & Guhathakurta, S.},
-  journal = {},
-  year    = {}
-}
+A citation for this methodology will be added once the accompanying paper is published.

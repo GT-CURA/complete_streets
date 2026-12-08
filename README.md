@@ -14,6 +14,25 @@ Several street elements (i.e., sidewalk, street buffer, bike lane, street parkin
 
 <br>
 
+## 🚀 Usage Examples and Tutorials
+
+Each folder has its own README with a step-by-step Quick Guide (environment setup → input preparation → execution → outputs). Start with Step 1, then run any element in Step 2.
+
+| Step | Module | Guide | Example material |
+|:---:|:---|:---|:---|
+| 1 | Road segment preparation | [README](step1_loader/README.md) | Notebook [`generate_points_lines.ipynb`](step1_loader/generate_points_lines.ipynb) |
+| 2 | Sidewalk | [README](step2_elements/sidewalk/README.md) | [Sample points](step2_elements/sidewalk/POINT_EPSG4326.geojson), [example outputs](step2_elements/sidewalk/outputs_automation), [manual annotation tool](step2_elements/sidewalk/manual_collection/README.md) |
+| 2 | Street buffer | [README](step2_elements/street_buffer/README.md) | [Manual annotation tool](step2_elements/street_buffer/manual_annotation/README.md) |
+| 2 | Bike lane | [README](step2_elements/bike_lane/README.md) | [Sample points](step2_elements/bike_lane/POINT_EPSG4326.geojson), [video tutorial](step2_elements/bike_lane/fig/bike_lane_tutorial.mp4), [training notebook](step2_elements/bike_lane/train/train.ipynb) |
+| 2 | Street parking | [README](step2_elements/street_parking/README.md) | Three notebooks covering sign detection, vehicle detection, and segment-level prediction |
+| 2 | Transit stop | [README](step2_elements/transit_stop/README.md) | [Sample GTFS feed (MARTA)](step2_elements/transit_stop/data/gtfs), [example output map](step2_elements/transit_stop/data/output/Transit_Attributes_Map.html) |
+| 2 | Amenities | [README](step2_elements/amenities/README.md) | [Amenity weights table](step2_elements/amenities/amenities_weigths.csv) |
+| 2 | Median | [README](step2_elements/median/README.md) | Derived in the Step 1 notebook |
+| 2 | Vehicular road | [README](step2_elements/vehicular_road/README.md) | Derived in the Step 1 notebook |
+| 3 | Composite score | [README](step3_scoring/README.md) | Element weights, score conversion criteria, [list of design manuals](step3_scoring/List_CSDesignManuals.xlsx) |
+
+<br>
+
 ## ✨ Features
 ### 1. step1_loader: *Road Segment Preparation*
 Preprocesses input road geometries to generate point- and line-based representations of target street segments. 
@@ -79,7 +98,6 @@ complete-street/
 │   │   ├── 3_seg_level_prediction.ipynb
 │   │   ├── neurvps_env.yaml
 │   │   ├── street_parking_env.yaml
-│   │   ├── result_map.html
 │   │   └── vehicle_detection/neurvps/
 │   ├── transit_stop/
 │   │   ├── README.md
